@@ -16,7 +16,7 @@ https://github.com/ocaml-multicore/ocaml-effects-tutorial
 https://github.com/ocaml-multicore/parallel-programming-in-multicore-ocaml
 3. OxCaml introduction
 https://github.com/oxcaml/tutorial-icfp25 
-(https://www.youtube.com/watch?v=qTSpEKZohKY)[Video: ICFP25]
+[Video: ICFP25](https://www.youtube.com/watch?v=qTSpEKZohKY)
 
 ***
 ## Level: Advanced

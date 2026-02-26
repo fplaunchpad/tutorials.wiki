@@ -1,4 +1,4 @@
-# Useful PLT / FP / O(x)Caml Tutorials
+# OCaml Tutorials
 
 ***
 

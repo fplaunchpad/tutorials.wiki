@@ -30,6 +30,7 @@ https://github.com/oxcaml/tutorial-icfp25
 ## Level: Advanced
 
 1. Parallelism without panic
+
 https://bobkonf.de/2026/morel.html
 ***
 
